@@ -87,6 +87,8 @@
   .entry-tags{ margin-top:8px; font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--accent); }
   .entry-links{ margin-top:8px; display:flex; gap:12px; font-size:13px; }
   .entry-links a{ border-bottom:1px solid var(--line); }
+  .entry-title a:hover{ color:var(--accent); }
+  .entry-links.under-title{ margin-top:4px; }
   .entry-links a:hover{ border-color:var(--accent); color:var(--accent); }
 
   .tl-item{ display:grid; grid-template-columns:148px 1fr; gap:20px; margin-bottom:22px; }
@@ -146,7 +148,6 @@
         <a href="mailto:andy04re@yonsei.ac.kr">Email</a>
         <a href="https://github.com/ANISO-JW">GitHub</a>
         <a href="cv.pdf">CV</a>
-        <a href="https://aniso-jw.github.io/robot-hand/en.html">Robot Hand Portfolio</a>
       </div>
       <div class="meta-row">Seoul, Korea</div>
     </div>
@@ -159,8 +160,8 @@
       <a class="entry-media" href="https://aniso-jw.github.io/tactile-page/"><video src="tactile-ffc.mp4" poster="tactile-sim.jpg" autoplay muted loop playsinline preload="auto" style="width:100%;height:100%;object-fit:cover;display:block" aria-label="MuJoCo model of the AmazingHand opening and closing, with the back-of-hand readout PCB and flat flex cables bending to the sensor fingertips"></video></a>
       <div>
         <div class="entry-year">2026 · in progress</div>
-        <div class="entry-title">Slip-Aware Tactile Fingertips for a Robot Hand</div>
-        <div class="entry-sub">Independent project</div>
+        <div class="entry-title"><a href="https://aniso-jw.github.io/tactile-page/">Slip-Aware Tactile Fingertips for a Robot Hand</a></div>
+        <div class="entry-links under-title"><a href="https://aniso-jw.github.io/tactile-page/">Project Page</a></div>
         <ul class="entry-desc">
           <li>Designed a bump-on-taxel fingertip sensor: one bump per 2×2 taxels on a 96-electrode flex PCB wrapped around a custom 3D-printed shell, so bump tilt gives a shear-to-normal ratio that warns of slip before it happens.</li>
           <li>Designed a 4-layer back-of-hand readout board adapted from OpenTac (STM32G431, 74HC595 row drivers, one ADG706 column mux shared by four fingers); flex PCBs and boards ordered.</li>
@@ -168,7 +169,6 @@
           <li>In simulation, a shear-ratio grip controller held a bar under a growing 0–3 N pull with the lowest grip force of any setting that did not drop it (8.4 N vs 10.1 N for the best fixed grip).</li>
         </ul>
         <div class="entry-tags">MuJoCo · Flex PCB · KiCad · STM32 · Tactile Sensing · Sim-to-Real</div>
-        <div class="entry-links"><a href="https://aniso-jw.github.io/tactile-page/">Project Page</a></div>
       </div>
     </article>
 
@@ -176,8 +176,8 @@
       <a class="entry-media" href="https://aniso-jw.github.io/robot-hand/en.html"><img src="tactile-hand.jpg" alt="3D-printed robot hand with PVDF and FSR sensors on its fingertips, wired to a breadboard with an ESP32 and ADS1115"></a>
       <div>
         <div class="entry-year">2026</div>
-        <div class="entry-title">FSR–PVDF Tactile Sensor</div>
-        <div class="entry-sub">Independent project</div>
+        <div class="entry-title"><a href="https://aniso-jw.github.io/robot-hand/en.html">FSR–PVDF Tactile Sensor</a></div>
+        <div class="entry-links under-title"><a href="https://aniso-jw.github.io/robot-hand/en.html">Project Page</a></div>
         <ul class="entry-desc">
           <li>Built a two-modality tactile front end: FSR normal-force sensing through a 16-bit I2C ADC, and PVDF-film slip-vibration sensing through a mid-rail-biased ×51 amplifier stage.</li>
           <li>Sized the amplifier gain by characterizing the sensor noise floor with an FFT on MCU-sampled data, after measuring that the unamplified slip signal fell below the ADC quantization floor.</li>
@@ -185,7 +185,6 @@
           <li>Integrated the sensor acquisition chain on a physical 8-DOF AmazingHand; hardware documentation includes live FSR channels and PVDF slip transients.</li>
         </ul>
         <div class="entry-tags">ESP32 · FSR / PVDF · Analog Front End · ADS1115 · FFT · Bench Testing</div>
-        <div class="entry-links"><a href="https://aniso-jw.github.io/robot-hand/en.html">Project Page</a></div>
       </div>
     </article>
 
